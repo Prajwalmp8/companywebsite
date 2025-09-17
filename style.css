@@ -1,0 +1,55 @@
+/* Body with animated background */
+body.wh {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(45deg, #f80808, #ffea01, #53272a);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #000;
+    animation: backgroundShift 20s linear infinite alternate;
+    transition: background 0.5s ease, color 0.5s ease;
+    overflow-x: hidden;
+}
+
+@keyframes backgroundShift {
+    0% { background: linear-gradient(45deg, #f80808, #ffea01, #53272a); }
+    25% { background: linear-gradient(45deg, #ffea01, #53272a, #f80808); }
+    50% { background: linear-gradient(45deg, #53272a, #f80808, #ffea01); }
+    75% { background: linear-gradient(45deg, #ff4b4b, #ffd700, #ffea01); }
+    100% { background: linear-gradient(45deg, #f80808, #ffea01, #53272a); }
+}
+
+/* Navbar styling */
+.navbar {
+    padding: 1rem 2rem;
+    background-color: rgba(255, 255, 255, 0.7) !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #000 !important;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.1);
+}
+
+.nav-link {
+    color: #000 !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ff8000 !important;
+}
+
+/* Carousel styling */
+.carousel-inner video {
+    object-fit: cover;
+    height: 60vh;
+    filter: brightness
+}
